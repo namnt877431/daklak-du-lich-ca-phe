@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Đắk Lắk – Du lịch &amp; Cà phê</title>
+  <meta name="description" content="Du lịch Cà phê Đắk Lắk – Hành trình khám phá vùng đất đại ngàn Tây Nguyên." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800;900&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="noise" aria-hidden="true"></div>
+
+  <!-- ================= HEADER ================= -->
+  <header class="header" id="header">
+    <a href="#" class="logo" aria-label="Đắk Lắk – Du lịch & Cà phê">
+      <span class="logo__badge"><img src="../assets/img/logo.png" alt="" /></span>
+      <span class="logo__text"><strong>Đắk Lắk</strong><small>Du lịch &amp; Cà phê</small></span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Điều hướng chính">
+      <a href="#" class="nav__link is-active">Trang chủ</a>
+      <a href="#kham-pha" class="nav__link">Khám phá</a>
+      <a href="#diem-den" class="nav__link">Điểm đến</a>
+      <a href="#le-hoi" class="nav__link">Lễ hội</a>
+      <a href="#trai-nghiem" class="nav__link">Trải nghiệm</a>
+      <a href="#" class="nav__link">Thư viện</a>
+    </nav>
+
+    <div class="header__actions">
+      <button class="icon-btn" aria-label="Tìm kiếm">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+      </button>
+      <a href="#" class="btn btn--gold btn--shine">Đặt tour
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+      </a>
+      <button class="icon-btn burger" id="burger" aria-label="Mở menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="hero">
+      <div class="hero__bg" data-depth="12" style="background-image:url('../assets/img/hero.jpg')"></div>
+      <div class="hero__veil"></div>
+      <div class="hero__aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+      <canvas class="hero__fx" id="fx" aria-hidden="true"></canvas>
+
+      <div class="hero__inner">
+        <div class="hero__content">
+          <span class="chip chip--glow" data-reveal>
+            <span class="chip__dot"></span> Lễ hội Cà phê Buôn Ma Thuột 2027
+          </span>
+
+          <h1 class="hero__title">
+            <span class="hero__kicker" data-split>Du lịch</span>
+            <span class="hero__main" data-split>Cà phê</span>
+            <span class="hero__main gold-text" data-split>Đắk Lắk</span>
+          </h1>
+
+          <p class="hero__sub" data-reveal>Hành trình khám phá vùng đất đại ngàn Tây Nguyên – nơi mỗi tách cà phê kể một câu chuyện về núi rừng, cồng chiêng và con người.</p>
+
+          <div class="hero__cta" data-reveal>
+            <a href="#diem-den" class="btn btn--gold btn--lg btn--shine magnetic">Khám phá ngay
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+            </a>
+            <a href="#trai-nghiem" class="btn btn--glass btn--lg magnetic">
+              <span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
+              Xem video
+            </a>
+          </div>
+
+          <div class="hero__stats" data-reveal>
+            <div><strong data-count="210">0</strong><span>ngàn ha cà phê</span></div>
+            <div><strong data-count="47">0</strong><span>dân tộc anh em</span></div>
+            <div><strong data-count="120" data-suffix="+">0</strong><span>điểm đến</span></div>
+          </div>
+        </div>
+
+        <!-- 3D floating stack -->
+        <div class="stage" id="stage" aria-hidden="true">
+          <div class="stage__inner">
+            <div class="stage__ring"></div>
+            <div class="stage__card holo">
+              <img src="../assets/img/dest-4.jpg" alt="" />
+              <div class="stage__glare"></div>
+              <div class="stage__label">
+                <small>Điểm đến hot</small>
+                <strong>Nhà dài Tây Nguyên</strong>
+              </div>
+            </div>
+            <div class="float float--a glass">
+              <span class="float__icon">☕</span>
+              <div><strong>Robusta</strong><small>Thủ phủ cà phê</small></div>
+            </div>
+            <div class="float float--b glass">
+              <span class="stars">★★★★★</span>
+              <small>4.9 · 12k đánh giá</small>
+            </div>
+            <div class="float float--c glass">
+              <img src="../assets/img/dest-3.jpg" alt="" />
+              <div><strong>Buôn Đôn</strong><small>Vùng đất của voi</small></div>
+            </div>
+            <span class="bean bean--1"></span>
+            <span class="bean bean--2"></span>
+            <span class="bean bean--3"></span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#kham-pha" class="scroll-hint" aria-label="Cuộn xuống"><span></span></a>
+    </section>
+
+    <!-- ================= MARQUEE ================= -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Cà phê Robusta</span><i>✦</i><span>Cồng chiêng Tây Nguyên</span><i>✦</i><span>Thác Dray Nur</span><i>✦</i><span>Buôn Đôn</span><i>✦</i><span>Hồ Lắk</span><i>✦</i><span>Nhà dài Ê Đê</span><i>✦</i>
+        <span>Cà phê Robusta</span><i>✦</i><span>Cồng chiêng Tây Nguyên</span><i>✦</i><span>Thác Dray Nur</span><i>✦</i><span>Buôn Đôn</span><i>✦</i><span>Hồ Lắk</span><i>✦</i><span>Nhà dài Ê Đê</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ================= CATEGORIES ================= -->
+    <section class="section" id="kham-pha">
+      <div class="container">
+        <header class="heading" data-reveal>
+          <span class="eyebrow">Khám phá</span>
+          <h2>Mọi trải nghiệm <span class="gold-text">trong một hành trình</span></h2>
+        </header>
+
+        <div class="tiles">
+          <a href="#diem-den" class="tile tilt" data-reveal>
+            <span class="tile__icon"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></svg></span>
+            <h3>Điểm đến nổi bật</h3><p>120+ địa danh</p><span class="tile__shine"></span>
+          </a>
+          <a href="#" class="tile tilt" data-reveal>
+            <span class="tile__icon"><svg viewBox="0 0 24 24" fill="currentColor"><ellipse cx="8.5" cy="9" rx="5.5" ry="6.5" transform="rotate(-35 8.5 9)"/><ellipse cx="15.5" cy="15" rx="5.5" ry="6.5" transform="rotate(-35 15.5 15)"/></svg></span>
+            <h3>Tour Cà phê</h3><p>Từ hạt đến tách</p><span class="tile__shine"></span>
+          </a>
+          <a href="#" class="tile tilt" data-reveal>
+            <span class="tile__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M2 11 12 3l10 8M5 9.5V21h14V9.5M9 21v-6h6v6"/></svg></span>
+            <h3>Văn hóa Tây Nguyên</h3><p>Di sản cồng chiêng</p><span class="tile__shine"></span>
+          </a>
+          <a href="#le-hoi" class="tile tilt" data-reveal>
+            <span class="tile__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span>
+            <h3>Sự kiện &amp; Lễ hội</h3><p>Quanh năm rộn ràng</p><span class="tile__shine"></span>
+          </a>
+          <a href="#" class="tile tilt" data-reveal>
+            <span class="tile__icon"><svg viewBox="0 0 24 24"><path d="M4 7h3l2-3h6l2 3h3a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2zm8 3a4 4 0 1 0 0 8 4 4 0 0 0 0-8z" fill="currentColor" fill-rule="evenodd"/></svg></span>
+            <h3>Ẩm thực Đặc sản</h3><p>Hương vị núi rừng</p><span class="tile__shine"></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 3D CAROUSEL ================= -->
+    <section class="section section--dark" id="diem-den">
+      <div class="container">
+        <header class="heading heading--row" data-reveal>
+          <div>
+            <span class="eyebrow">Điểm đến nổi bật</span>
+            <h2>Những nơi <span class="gold-text">không thể bỏ lỡ</span></h2>
+          </div>
+          <div class="carousel__nav">
+            <button class="round-btn" id="prev" aria-label="Trước"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m15 6-6 6 6 6"/></svg></button>
+            <button class="round-btn" id="next" aria-label="Sau"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m9 6 6 6-6 6"/></svg></button>
+          </div>
+        </header>
+      </div>
+
+      <div class="carousel" id="carousel">
+        <div class="carousel__floor"></div>
+        <div class="carousel__ring" id="ring">
+          <!-- items injected by JS -->
+        </div>
+      </div>
+
+      <div class="carousel__info container" id="carouselInfo" aria-live="polite">
+        <h3 id="ciTitle">Bảo tàng Thế giới Cà phê</h3>
+        <p id="ciDesc">Không gian cà phê độc đáo</p>
+      </div>
+    </section>
+
+    <!-- ================= FESTIVAL COUNTDOWN ================= -->
+    <section class="festival" id="le-hoi">
+      <div class="festival__bg" style="background-image:url('../assets/img/landscape.jpg')"></div>
+      <div class="container festival__inner">
+        <div class="festival__text" data-reveal>
+          <span class="eyebrow">Sự kiện đặc biệt</span>
+          <h2>Lễ hội Cà phê<br /><span class="gold-text">Buôn Ma Thuột</span></h2>
+          <p>Đắm chìm trong không gian âm nhạc cồng chiêng, đường phố cà phê, trình diễn rang xay và hàng trăm gian hàng đặc sản đại ngàn.</p>
+        </div>
+        <div class="countdown holo" data-reveal>
+          <p class="countdown__label">Đếm ngược tới ngày khai mạc (dự kiến)</p>
+          <div class="countdown__grid">
+            <div><strong id="cdD">00</strong><span>Ngày</span></div>
+            <div><strong id="cdH">00</strong><span>Giờ</span></div>
+            <div><strong id="cdM">00</strong><span>Phút</span></div>
+            <div><strong id="cdS">00</strong><span>Giây</span></div>
+          </div>
+          <a href="#" class="btn btn--gold btn--shine btn--block">Đăng ký tham gia</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section class="section" id="trai-nghiem">
+      <div class="container split">
+        <div class="split__media tilt tilt--soft" data-reveal>
+          <div class="frame holo">
+            <img src="../assets/img/promo.jpg" alt="Trải nghiệm Du lịch Cà phê tại Đắk Lắk" />
+            <div class="stage__glare"></div>
+          </div>
+          <div class="badge-3d"><strong>100%</strong><span>Cà phê<br />nguyên chất</span></div>
+        </div>
+        <div class="split__text" data-reveal>
+          <span class="eyebrow">Miền đất của những hương vị</span>
+          <h2>Trải nghiệm <span class="gold-text">Du lịch Cà phê</span> tại Đắk Lắk</h2>
+          <p>Đến với Đắk Lắk, bạn không chỉ được chiêm ngưỡng thiên nhiên hùng vĩ, mà còn đắm mình trong văn hóa cồng chiêng, thưởng thức cà phê nguyên chất giữa những đồi cà phê bạt ngàn.</p>
+          <ul class="checks">
+            <li>Thu hoạch &amp; rang xay cùng nông dân bản địa</li>
+            <li>Homestay trong nhà dài truyền thống</li>
+            <li>Đêm lửa trại &amp; cồng chiêng giữa buôn làng</li>
+          </ul>
+          <a href="#" class="btn btn--gold btn--lg btn--shine magnetic">Tìm hiểu thêm
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#" class="logo">
+        <span class="logo__badge"><img src="../assets/img/logo.png" alt="" /></span>
+        <span class="logo__text"><strong>Đắk Lắk</strong><small>Du lịch &amp; Cà phê</small></span>
+      </a>
+      <p>© 2026 Cổng thông tin Du lịch &amp; Cà phê Đắk Lắk.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
