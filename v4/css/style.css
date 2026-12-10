@@ -994,3 +994,20 @@ html { scrollbar-width: thin; scrollbar-color: #c9a15e transparent; }
 /* neo cuộn: chừa chỗ cho header dính để tiêu đề không bị che */
 html { scroll-padding-top: 110px; }
 @media (max-width: 640px) { html { scroll-padding-top: 90px; } }
+
+/* ảnh slide tỉ lệ 4:3 – canh phải, giữ trọn chiều cao để chủ thể không lọt vào vùng mờ */
+@media (min-width: 641px) {
+  .hero .slide--fit { background-size: auto 100%; background-position: right center; background-repeat: no-repeat; }
+}
+
+/* slide canh phải theo tỉ lệ ảnh (--ar): vùng mờ bắt đầu đúng mép trái ảnh → không còn mép cứng */
+.hero .slider { --hh: clamp(540px, 58vw, 700px); height: var(--hh); }
+@media (min-width: 641px) {
+  .hero .slide--fit {
+    --x0: max(calc(var(--edge) + 380px), calc(100% - var(--hh) * var(--ar, 1.5)));
+    background-size: auto 100%; background-position: right center; background-repeat: no-repeat;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0, transparent var(--x0), rgba(0,0,0,.5) calc(var(--x0) + 150px), #000 calc(var(--x0) + 320px)), linear-gradient(180deg, #000 0, #000 66%, transparent 100%);
+    mask-image: linear-gradient(90deg, transparent 0, transparent var(--x0), rgba(0,0,0,.5) calc(var(--x0) + 150px), #000 calc(var(--x0) + 320px)), linear-gradient(180deg, #000 0, #000 66%, transparent 100%);
+    transform-origin: 100% 50%;
+  }
+}
