@@ -990,3 +990,7 @@ html { scrollbar-width: thin; scrollbar-color: #c9a15e transparent; }
   filter: drop-shadow(0 2px 4px rgba(60, 36, 12, .3));
 }
 @media (max-width: 640px) { .marquee__track i { width: 26px; height: 26px; } }
+
+/* neo cuộn: chừa chỗ cho header dính để tiêu đề không bị che */
+html { scroll-padding-top: 110px; }
+@media (max-width: 640px) { html { scroll-padding-top: 90px; } }
