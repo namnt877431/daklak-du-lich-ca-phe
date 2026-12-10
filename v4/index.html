@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lễ hội Cà phê Buôn Ma Thuột – Cổng thông tin (concept giao diện)</title>
+  <meta name="description" content="Concept cải tiến giao diện cổng thông tin Lễ hội Cà phê Buôn Ma Thuột." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700&family=Inter+Tight:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Hạt cà phê rơi ở 2 lề trống -->
+  <div class="beans" aria-hidden="true"><div class="beans__side beans__side--l"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="beans__side beans__side--r"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3e2b8"/><stop offset=".5" stop-color="#d8b26a"/><stop offset="1" stop-color="#a8782f"/></linearGradient></defs>
+    <symbol id="i-mark" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="none" stroke="url(#lg)" stroke-width="2"/><ellipse cx="24" cy="24" rx="10" ry="14" fill="url(#lg)" transform="rotate(25 24 24)"/><path d="M19 12c6 6-4 18 6 24" stroke="#2a1708" stroke-width="2.2" fill="none" stroke-linecap="round" transform="rotate(25 24 24)"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-chev" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10h18M8 3v4M16 3v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></symbol>
+    <symbol id="i-cup" viewBox="0 0 24 24"><path d="M4 9h13v4a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6zM17 10h1.5a2.5 2.5 0 0 1 0 5H17M8 3c1 1-1 2 0 4M12 3c1 1-1 2 0 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="m3 17 5-5 4 4 3-3 6 6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="15.5" cy="8.5" r="1.5" fill="currentColor"/></symbol>
+    <symbol id="i-video" viewBox="0 0 24 24"><rect x="2" y="5" width="15" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="m17 10 5-3v10l-5-3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 11v6M12 7.5v.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4M4 20h16M8 16v-5M12 16V8M16 16v-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-vote" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="3" y="4" width="18" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  </svg>
+
+  <!-- ================= TOP BAR ================= -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <time class="topbar__date" id="today"></time>
+      <p class="topbar__msg">Chào mừng quý vị đến với Cổng thông tin Lễ hội Cà phê Buôn Ma Thuột</p>
+      <div class="lang" role="group" aria-label="Ngôn ngữ">
+        <button class="is-active">Tiếng Việt</button><button>English</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= HEADER ================= -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="#" class="logo" aria-label="Lễ hội Cà phê Buôn Ma Thuột – Trang chủ">
+        <span class="logo__mark" aria-hidden="true"><svg><use href="#i-mark"/></svg></span>
+        <span class="logo__text"><small>Coffee Festival</small><strong>Buôn Ma Thuột</strong></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Điều hướng chính">
+        <a href="#" class="nav__link is-active">Trang chủ</a>
+        <a href="#" class="nav__link">Giới thiệu</a>
+        <div class="nav__item has-sub">
+          <a href="#tin-tuc" class="nav__link">Hoạt động lễ hội <svg class="nav__caret"><use href="#i-down"/></svg></a>
+          <div class="sub glass">
+            <a href="#">Lễ khai mạc</a>
+            <a href="#">Các hoạt động triển lãm, hội thảo</a>
+            <a href="#">Các hoạt động quảng bá, tôn vinh</a>
+            <a href="#">Xúc tiến thương mại</a>
+            <a href="#">Market lễ hội</a>
+          </div>
+        </div>
+        <a href="#du-lich" class="nav__link">Danh thắng – Du lịch</a>
+        <a href="#lien-he" class="nav__link">Liên hệ</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="icon-btn" id="searchBtn" aria-label="Tìm kiếm"><svg><use href="#i-search"/></svg></button>
+        <a href="#album" class="btn btn--primary">Chia sẻ ảnh lễ hội</a>
+        <button class="icon-btn burger" id="burger" aria-label="Mở menu" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </div>
+    <form class="searchbar glass" id="searchbar" role="search" onsubmit="event.preventDefault()">
+      <svg><use href="#i-search"/></svg>
+      <input type="search" placeholder="Tìm tin bài, hoạt động, địa điểm…" aria-label="Tìm kiếm" />
+      <button type="submit" class="btn btn--primary btn--sm">Tìm</button>
+    </form>
+  </header>
+
+  <main>
+    <!-- ================= HERO SLIDER ================= -->
+    <section class="hero container" aria-label="Ảnh nổi bật">
+      <div class="slider" id="slider">
+        <div class="slide is-active" style="background-image:url('../assets/img/hero.jpg')"></div>
+        <div class="slide" style="background-image:url('../assets/img/dest-1.jpg')"></div>
+        <div class="slide" style="background-image:url('../assets/img/landscape.jpg')"></div>
+        <div class="slide" style="background-image:url('../assets/img/dest-4.jpg')"></div>
+        <div class="slider__shade"></div>
+
+        <div class="hero__card glass">
+          <span class="hero__edition">Lần thứ 09 · Năm 2025 · Buon Ma Thuot Coffee Festival</span>
+          <h1><span class="h-solid">Lễ hội</span> <span class="h-outline">Cà phê</span> <span class="h-red">Buôn Ma Thuột.</span></h1>
+          <p class="hero__theme">“Buôn Ma Thuột – Điểm đến của cà phê thế giới”</p>
+          <p class="hero__date"><svg><use href="#i-cal"/></svg> Từ ngày 09/3/2025 đến ngày 13/3/2025</p>
+          <div class="hero__cta">
+            <a href="#tin-tuc" class="btn btn--primary">Tin bài lễ hội <span class="ne">↗</span></a>
+            <a href="#video" class="btn btn--glass"><svg><use href="#i-play"/></svg> Video</a>
+          </div>
+        </div>
+
+        <div class="slider__ctrl">
+          <button class="slider__btn" data-dir="-1" aria-label="Ảnh trước"><svg style="transform:scaleX(-1)"><use href="#i-chev"/></svg></button>
+          <div class="slider__dots" id="dots"></div>
+          <button class="slider__btn" data-dir="1" aria-label="Ảnh sau"><svg><use href="#i-chev"/></svg></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BĂNG RÔN CHẠY NGANG ================= -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Điểm đến của cà phê thế giới</span><i>✦</i><span>Lễ hội đường phố</span><i>✦</i><span>Đường sách cà phê</span><i>✦</i><span>Hội trại cà phê</span><i>✦</i><span>Giao thương quốc tế</span><i>✦</i><span>Thành phố cà phê</span><i>✦</i>
+        <span>Điểm đến của cà phê thế giới</span><i>✦</i><span>Lễ hội đường phố</span><i>✦</i><span>Đường sách cà phê</span><i>✦</i><span>Hội trại cà phê</span><i>✦</i><span>Giao thương quốc tế</span><i>✦</i><span>Thành phố cà phê</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ================= CATEGORIES ================= -->
+    <nav class="container cats" aria-label="Chuyên mục">
+      <div class="cats__track">
+        <a href="#" class="chip">Văn bản lễ hội</a>
+        <a href="#" class="chip">Cuộc thi video clip về cà phê Buôn Ma Thuột</a>
+        <a href="#" class="chip">Lễ khai mạc</a>
+        <a href="#" class="chip">Triển lãm, hội thảo</a>
+        <a href="#" class="chip">Quảng bá, tôn vinh</a>
+        <a href="#" class="chip">Hành trình du lịch</a>
+        <a href="#" class="chip">Tin tức ngành cà phê</a>
+        <a href="#" class="chip">Xúc tiến thương mại</a>
+        <a href="#" class="chip">Tư liệu về cà phê</a>
+        <a href="#" class="chip">Người phát ngôn</a>
+        <a href="#" class="chip">Market lễ hội</a>
+        <a href="#" class="chip">Tư liệu video, hình ảnh 2025</a>
+      </div>
+    </nav>
+
+    <!-- ================= MAIN + SIDEBAR ================= -->
+    <div class="container layout" id="tin-tuc">
+      <div class="content">
+
+        <!-- Featured -->
+        <section class="block">
+          <header class="block__head">
+            <h2><span class="idx">01</span><span class="h2t">Tin nổi bật<small>Featured news</small></span></h2>
+          </header>
+          <div class="featured">
+            <a href="#" class="lead">
+              <span class="lead__img"><img src="../assets/img/hero.jpg" alt="" /></span>
+              <span class="tag">Tin bài lễ hội</span>
+              <h3>UBND huyện Krông Pắc đề nghị UBND tỉnh khen thưởng 8 tập thể, cá nhân tại Lễ hội Cà phê Buôn Ma Thuột lần thứ 9 năm 2025</h3>
+              <time>19/03/2025 · 02:44</time>
+              <p>Căn cứ Kế hoạch số 39/KH-BTC ngày 06/02/2025 của Ban Tổ chức Lễ hội Cà phê Buôn Ma Thuột lần thứ 9 năm 2025, ngày 14/3 UBND huyện Krông Pắc ban hành văn bản đề nghị Sở Văn hóa, Thể thao và Du lịch xem xét đề xuất khen thưởng…</p>
+            </a>
+            <div class="latest">
+              <h3 class="latest__title">Tin mới</h3>
+              <a href="#" class="mini">
+                <img src="../assets/img/landscape.jpg" alt="" />
+                <span><b>Bế mạc Lễ hội Cà phê Buôn Ma Thuột lần thứ 9 năm 2025: “Buôn Ma Thuột – Thành phố cà phê”</b><time>14/03/2025 · 16:36</time></span>
+              </a>
+              <a href="#" class="mini">
+                <img src="../assets/img/promo.jpg" alt="" />
+                <span><b>Trao giải Cuộc thi Rang cà phê đặc sản Việt Nam 2025</b><time>14/03/2025 · 16:27</time></span>
+              </a>
+              <a href="#" class="mini">
+                <img src="../assets/img/dest-4.jpg" alt="" />
+                <span><b>Lễ bế mạc với chủ đề “Buôn Ma Thuột – Thành phố cà phê” đã khép lại một kỳ lễ hội ấn tượng, an toàn, thành công</b><time>14/03/2025 · 14:25</time></span>
+              </a>
+              <a href="#" class="mini">
+                <img src="../assets/img/dest-3.jpg" alt="" />
+                <span><b>“Tết” của... cà phê</b><time>13/03/2025 · 21:47</time></span>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- Contest banner -->
+        <a href="#" class="contest">
+          <span class="contest__bg" style="background-image:url('../assets/img/promo.jpg')"></span>
+          <span class="contest__label">Cuộc thi</span>
+          <strong>Sáng tạo nội dung số tuyên truyền Lễ hội Cà phê trên môi trường mạng<small>Digital content contest</small></strong>
+          <span class="btn btn--primary btn--sm">Xem thể lệ <span class="ne">↗</span></span>
+        </a>
+
+        <!-- Tin bài lễ hội -->
+        <section class="block">
+          <header class="block__head">
+            <h2><span class="idx">02</span><span class="h2t">Tin bài lễ hội<small>Festival news</small></span></h2>
+            <a href="#" class="more">Xem tất cả <span class="ne">↗</span></a>
+          </header>
+          <div class="list-block">
+            <a href="#" class="row-lead">
+              <img src="../assets/img/landscape.jpg" alt="" />
+              <span>
+                <h3>Bế mạc Lễ hội Cà phê Buôn Ma Thuột lần thứ 9 năm 2025: “Buôn Ma Thuột – Thành phố cà phê”</h3>
+                <time>14/03/2025 · 16:36</time>
+                <p>Lễ bế mạc khép lại 5 ngày lễ hội sôi động với nhiều hoạt động văn hóa, quảng bá, xúc tiến thương mại đặc sắc tại Quảng trường 10 tháng 3.</p>
+              </span>
+            </a>
+            <ul class="headlines">
+              <li><a href="#">Trao giải Cuộc thi Rang cà phê đặc sản Việt Nam 2025</a><time>14/03/2025</time></li>
+              <li><a href="#">Lễ bế mạc với chủ đề “Buôn Ma Thuột – Thành phố cà phê” đã khép lại một kỳ lễ hội ấn tượng, an toàn, thành công</a><time>14/03/2025</time></li>
+              <li><a href="#">“Tết” của... cà phê</a><time>13/03/2025</time></li>
+              <li><a href="#">UBND huyện Krông Pắc đề nghị UBND tỉnh khen thưởng 8 tập thể, cá nhân tại Lễ hội lần thứ 9</a><time>19/03/2025</time></li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- Tin tức ngành cà phê -->
+        <section class="block">
+          <header class="block__head">
+            <h2><span class="idx">03</span><span class="h2t">Tin tức ngành cà phê<small>Coffee industry</small></span></h2>
+            <a href="#" class="more">Xem tất cả <span class="ne">↗</span></a>
+          </header>
+          <div class="list-block">
+            <a href="#" class="row-lead">
+              <img src="../assets/img/dest-1.jpg" alt="" />
+              <span>
+                <h3>Hội nghị giao thương quốc tế: Kết nối, nâng tầm cà phê Việt</h3>
+                <time>12/03/2025 · 15:37</time>
+                <p>Sáng 11/3, tại TP. Buôn Ma Thuột (tỉnh Đắk Lắk) diễn ra Hội nghị giao thương quốc tế – Kết nối, nâng tầm cà phê Việt. Đây là một trong những hoạt động chính trong khuôn khổ Lễ hội cà phê Buôn Ma Thuột lần thứ 9 năm 2025.</p>
+              </span>
+            </a>
+            <ul class="headlines">
+              <li><a href="#">Chuyên gia hiến kế nâng tầm giá trị cà phê Việt</a><time>11/03/2025</time></li>
+              <li><a href="#">Phó Thủ tướng Trần Hồng Hà: “Cà phê Việt Nam không chỉ là thức uống mà là câu chuyện của thời gian, sự kết nối”</a><time>11/03/2025</time></li>
+              <li><a href="#">Khai mạc Hội trại Cà phê với chủ đề “Đồng hành – chia sẻ”</a><time>11/03/2025</time></li>
+            </ul>
+          </div>
+        </section>
+      </div>
+
+      <!-- ================= SIDEBAR ================= -->
+      <aside class="sidebar">
+        <a href="#" class="poster">
+          <img src="../assets/img/promo.jpg" alt="Poster Lễ hội Cà phê Buôn Ma Thuột lần thứ 9 năm 2025" />
+          <span class="poster__cap glass"><small>Lần thứ 9 · 2025</small><b>Buôn Ma Thuột – Điểm đến của cà phê thế giới</b></span>
+        </a>
+
+        <section class="widget" id="video">
+          <h3 class="widget__title">Video hướng dẫn chính thức<small>Official video</small></h3>
+          <div class="player">
+            <img src="../assets/img/hero.jpg" alt="" id="videoPoster" />
+            <button class="player__play" aria-label="Phát video"><svg><use href="#i-play"/></svg></button>
+          </div>
+          <ul class="vlist" id="videoList">
+            <li class="is-active" data-img="../assets/img/hero.jpg">(Video) Mãn nhãn với Lễ hội ánh sáng</li>
+            <li data-img="../assets/img/dest-1.jpg">Hội nghị giao thương quốc tế: Kết nối, nâng tầm cà phê Việt</li>
+            <li data-img="../assets/img/dest-3.jpg">Trailer giới thiệu Hội thi Nhà nông đua tài 2025</li>
+            <li data-img="../assets/img/dest-4.jpg">(Video) Đa dạng sắc màu Lễ hội</li>
+          </ul>
+        </section>
+
+        <section class="widget">
+          <h3 class="widget__title">Thông tin cần biết<small>Useful info</small></h3>
+          <ul class="infolist">
+            <li><a href="#"><span>⛅</span>Dự báo thời tiết<svg><use href="#i-chev"/></svg></a></li>
+            <li><a href="#"><span>☕</span>Giá cà phê<svg><use href="#i-chev"/></svg></a></li>
+            <li><a href="#"><span>🥇</span>Tỷ giá vàng<svg><use href="#i-chev"/></svg></a></li>
+            <li><a href="#"><span>💱</span>Tỷ giá ngoại tệ<svg><use href="#i-chev"/></svg></a></li>
+            <li><a href="#"><span>📈</span>Chứng khoán<svg><use href="#i-chev"/></svg></a></li>
+          </ul>
+        </section>
+
+        <form class="widget poll" id="poll">
+          <h3 class="widget__title">Bình chọn<small>Poll</small></h3>
+          <p class="poll__q">Trong Lễ hội Cà phê Buôn Ma Thuột lần thứ 8, bạn thích điều gì nhất?</p>
+          <label class="poll__opt"><input type="radio" name="poll" value="0" /><span class="poll__bar"></span><span class="poll__txt">Lễ hội đường phố</span><b class="poll__pct"></b></label>
+          <label class="poll__opt"><input type="radio" name="poll" value="1" /><span class="poll__bar"></span><span class="poll__txt">Đường sách Cà phê Buôn Ma Thuột</span><b class="poll__pct"></b></label>
+          <label class="poll__opt"><input type="radio" name="poll" value="2" /><span class="poll__bar"></span><span class="poll__txt">Hoạt động khác</span><b class="poll__pct"></b></label>
+          <label class="poll__opt"><input type="radio" name="poll" value="3" /><span class="poll__bar"></span><span class="poll__txt">Thêm</span><b class="poll__pct"></b></label>
+          <div class="poll__actions">
+            <button type="submit" class="btn btn--primary btn--sm">Bình chọn</button>
+            <button type="button" class="btn btn--ghost btn--sm" id="pollResult">Kết quả</button>
+          </div>
+        </form>
+
+        <section class="widget">
+          <h3 class="widget__title">Thống kê truy cập<small>Visitors</small></h3>
+          <dl class="stats">
+            <div><dt>Hôm nay</dt><dd>1.514<i>+</i></dd></div>
+            <div><dt>Tất cả</dt><dd>12,7<i>M</i></dd></div>
+          </dl>
+        </section>
+
+        <section class="widget">
+          <h3 class="widget__title">Liên kết web<small>Links</small></h3>
+          <select class="select" aria-label="Liên kết web">
+            <option>-- Vui lòng chọn --</option>
+            <option>Cổng thông tin điện tử tỉnh Đắk Lắk</option>
+            <option>Sở Văn hóa, Thể thao và Du lịch tỉnh Đắk Lắk</option>
+          </select>
+        </section>
+
+        <div class="ad">Quảng cáo</div>
+      </aside>
+    </div>
+
+    <!-- ================= ALBUM ================= -->
+    <section class="section" id="album">
+      <div class="container">
+        <header class="block__head">
+          <h2><span class="idx">04</span><span class="h2t">Album ảnh<small>Photo album</small></span></h2>
+          <a href="#" class="more">Chia sẻ ảnh lễ hội <span class="ne">↗</span></a>
+        </header>
+        <div class="gallery">
+          <button class="g g--big"><img src="../assets/img/hero.jpg" alt="Toàn cảnh Buôn Ma Thuột" loading="lazy" /></button>
+          <button class="g"><img src="../assets/img/dest-4.jpg" alt="Nhà dài Tây Nguyên" loading="lazy" /></button>
+          <button class="g"><img src="../assets/img/dest-2.jpg" alt="Thác Dray Nur" loading="lazy" /></button>
+          <button class="g"><img src="../assets/img/dest-3.jpg" alt="Buôn Đôn" loading="lazy" /></button>
+          <button class="g"><img src="../assets/img/dest-1.jpg" alt="Bảo tàng Thế giới Cà phê" loading="lazy" /></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DANH THẮNG ================= -->
+    <section class="section section--tint" id="du-lich">
+      <div class="container">
+        <header class="block__head">
+          <h2><span class="idx">05</span><span class="h2t">Danh thắng – Du lịch<small>Destinations</small></span></h2>
+          <a href="#" class="more">Hành trình du lịch <span class="ne">↗</span></a>
+        </header>
+        <div class="places">
+          <a href="#" class="place"><img src="../assets/img/dest-1.jpg" alt="" loading="lazy" /><span class="place__cap glass"><b>Bảo tàng Thế giới Cà phê</b><small>Buôn Ma Thuột</small></span></a>
+          <a href="#" class="place"><img src="../assets/img/dest-2.jpg" alt="" loading="lazy" /><span class="place__cap glass"><b>Thác Dray Nur</b><small>Krông Ana</small></span></a>
+          <a href="#" class="place"><img src="../assets/img/dest-3.jpg" alt="" loading="lazy" /><span class="place__cap glass"><b>Buôn Đôn</b><small>Vùng đất của voi</small></span></a>
+          <a href="#" class="place"><img src="../assets/img/dest-4.jpg" alt="" loading="lazy" /><span class="place__cap glass"><b>Nhà dài Tây Nguyên</b><small>Văn hóa bản địa</small></span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer" id="lien-he">
+    <div class="footer__brocade" aria-hidden="true"></div>
+
+    <!-- Hẹn gặp lại + đăng ký nhận tin -->
+    <div class="container footer__cta">
+      <div class="footer__next">
+        <span class="footer__eyebrow">Hẹn gặp lại · See you in 2027</span>
+        <h2>Lễ hội Cà phê<br><em>lần thứ 10</em></h2>
+        <div class="fcd" id="footCountdown" aria-label="Đếm ngược đến lễ hội lần thứ 10">
+          <div><b data-u="d">000</b><small>Ngày</small></div>
+          <div><b data-u="h">00</b><small>Giờ</small></div>
+          <div><b data-u="m">00</b><small>Phút</small></div>
+          <div><b data-u="s">00</b><small>Giây</small></div>
+        </div>
+      </div>
+      <form class="footer__sub" onsubmit="event.preventDefault(); this.classList.add('is-done')">
+        <label for="subMail">Nhận tin lễ hội<small>Newsletter</small></label>
+        <p>Lịch sự kiện, chương trình và ưu đãi du lịch Đắk Lắk gửi thẳng vào hộp thư của bạn.</p>
+        <div class="footer__field">
+          <input id="subMail" type="email" placeholder="Email của bạn" required />
+          <button class="btn btn--primary" type="submit">Đăng ký <span class="ne">↗</span></button>
+        </div>
+        <span class="footer__thanks">Cảm ơn bạn! Chúng tôi sẽ gửi tin sớm nhất.</span>
+      </form>
+    </div>
+
+    <!-- 4 cột -->
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#" class="logo logo--light">
+          <span class="logo__mark" aria-hidden="true"><svg><use href="#i-mark"/></svg></span>
+          <span class="logo__text"><small>Coffee Festival</small><strong>Buôn Ma Thuột</strong></span>
+        </a>
+        <p>Cổng thông tin chính thức của Lễ hội Cà phê Buôn Ma Thuột – nơi hội tụ văn hóa cà phê Tây Nguyên và bạn bè quốc tế.</p>
+        <div class="socials">
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8h2.5V4.5H14A4 4 0 0 0 10 8.5V11H7.5v3.5H10V21h3.5v-6.5H16l.5-3.5h-3V8.8c0-.5.3-.8.5-.8z" fill="currentColor"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 9v6l5-3z" fill="currentColor"/></svg></a>
+          <a href="#" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5M14 3c.4 2.6 2.2 4.4 5 4.6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg></a>
+          <a href="#" aria-label="Zalo" class="socials__txt">Zalo</a>
+        </div>
+      </div>
+      <nav class="footer__col" aria-label="Lễ hội">
+        <h4>Lễ hội<small>Festival</small></h4>
+        <a href="#">Giới thiệu lễ hội</a><a href="#tin-tuc">Hoạt động lễ hội</a><a href="#">Văn bản lễ hội</a><a href="#">Cuộc thi video clip</a><a href="#album">Album ảnh</a>
+      </nav>
+      <nav class="footer__col" aria-label="Khám phá">
+        <h4>Khám phá<small>Explore</small></h4>
+        <a href="#du-lich">Danh thắng – Du lịch</a><a href="#">Hành trình du lịch</a><a href="#">Tin tức ngành cà phê</a><a href="#album">Chia sẻ ảnh lễ hội</a><a href="#">English</a>
+      </nav>
+      <div class="footer__col footer__contact">
+        <h4>Liên hệ<small>Contact</small></h4>
+        <p><svg><use href="#i-info"/></svg><span><b>Bản quyền thuộc</b>Sở Văn hóa, Thể thao và Du lịch tỉnh Đắk Lắk</span></p>
+        <p><svg><use href="#i-pin"/></svg><span><b>Địa chỉ</b>48 Nguyễn Tất Thành, Thắng Lợi, Buôn Ma Thuột, Đắk Lắk</span></p>
+        <p><svg><use href="#i-link"/></svg><span><b>Email</b><a href="mailto:hiepnq@vhttdl.daklak.gov.vn">hiepnq@vhttdl.daklak.gov.vn</a></span></p>
+      </div>
+    </div>
+
+    <div class="container footer__editor">
+      <p><b>Phụ trách Ban biên tập:</b> Ông Nguyễn Quốc Hiệp – Phó Giám đốc Sở Văn hóa, Thể thao và Du lịch tỉnh Đắk Lắk</p>
+    </div>
+
+    <div class="footer__wordmark" aria-hidden="true">Buôn Ma Thuột</div>
+
+    <div class="container footer__bottom">
+      <p>© 2026 Sở VHTTDL Đắk Lắk · Thiết kế bởi Trung tâm Giám sát, điều hành đô thị thông minh tỉnh Đắk Lắk</p>
+      <p class="footer__concept">Bản concept giao diện · ảnh minh họa tạm thời</p>
+      <a href="#" class="totop" aria-label="Lên đầu trang"><svg style="transform:rotate(-90deg)"><use href="#i-arrow"/></svg></a>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox__close" aria-label="Đóng">×</button>
+    <img alt="" />
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/bglab.js"></script>
+</body>
+</html>
